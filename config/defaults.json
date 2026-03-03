@@ -1,0 +1,15 @@
+{
+  "research_topics": [
+    "LLM AND Finance"
+  ],
+  "papers_per_topic": 5,
+  "update_frequency": "daily",
+  "relevance_threshold": 0.7,
+  "max_storage_days": 30,
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "llm_model": "llama3.1:8b",
+  "database_config": {
+    "chroma_path": "data/chroma_db",
+    "tinydb_path": "data/papers.json"
+  }
+}
